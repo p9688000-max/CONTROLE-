@@ -12,7 +12,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 8.7
-      - run: unzip -q GamepadCelular.zip
+      - run: unzip -q ./*.zip
       - run: cd GamepadCelular && gradle assembleDebug --no-daemon
       - uses: actions/upload-artifact@v4
         with:
